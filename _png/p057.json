@@ -1,0 +1,347 @@
+{
+  "ocr_result": [
+    {
+      "bottom_right_x": 938,
+      "bottom_right_y": 85,
+      "confidence": 0.999773,
+      "content": "第四章常用流行病学研究方法",
+      "top_left_x": 665,
+      "top_left_y": 67
+    },
+    {
+      "bottom_right_x": 938,
+      "bottom_right_y": 139,
+      "confidence": 0.99129,
+      "content": "作为暴露人群，E比C更广泛些。但对本题而言则为错误选项，D因不能出现研究结局，故不能",
+      "top_left_x": 109,
+      "top_left_y": 123
+    },
+    {
+      "bottom_right_x": 312,
+      "bottom_right_y": 170,
+      "confidence": 0.997399,
+      "content": "作为队列研究的暴露者。",
+      "top_left_x": 109,
+      "top_left_y": 154
+    },
+    {
+      "bottom_right_x": 195,
+      "bottom_right_y": 202,
+      "confidence": 0.993008,
+      "content": "18.B",
+      "top_left_x": 145,
+      "top_left_y": 184
+    },
+    {
+      "bottom_right_x": 938,
+      "bottom_right_y": 235,
+      "confidence": 0.997516,
+      "content": "[题析]队列研究中发病密度或称人时率，是用观察人时数做分母计算的率。A为现况研究",
+      "top_left_x": 145,
+      "top_left_y": 214
+    },
+    {
+      "bottom_right_x": 937,
+      "bottom_right_y": 264,
+      "confidence": 0.998634,
+      "content": "中获得的率，分母为总人口数或平均人口数，C的分母为病人总数，D为人群总人数或平均人口",
+      "top_left_x": 109,
+      "top_left_y": 249
+    },
+    {
+      "bottom_right_x": 388,
+      "bottom_right_y": 295,
+      "confidence": 0.994756,
+      "content": "数，E的分母为观察开始的人数。",
+      "top_left_x": 108,
+      "top_left_y": 279
+    },
+    {
+      "bottom_right_x": 198,
+      "bottom_right_y": 328,
+      "confidence": 0.999911,
+      "content": "19.A",
+      "top_left_x": 146,
+      "top_left_y": 311
+    },
+    {
+      "bottom_right_x": 938,
+      "bottom_right_y": 361,
+      "confidence": 0.993172,
+      "content": "题析]主要考察这些指标的计算。队列研究中两组的疾病率的差值即为归因危险度",
+      "top_left_x": 146,
+      "top_left_y": 342
+    },
+    {
+      "bottom_right_x": 937,
+      "bottom_right_y": 391,
+      "confidence": 0.998336,
+      "content": "AR）。B为相对危险度，为两组疾病率的比值，C为比值比，为病例对照研究中反映因素与疾",
+      "top_left_x": 109,
+      "top_left_y": 374
+    },
+    {
+      "bottom_right_x": 938,
+      "bottom_right_y": 422,
+      "confidence": 0.99639,
+      "content": "病联系强度的指标，D为人群归因危险度，为人群中的疾病率与对照组的率的差值，E为归因危",
+      "top_left_x": 108,
+      "top_left_y": 407
+    },
+    {
+      "bottom_right_x": 214,
+      "bottom_right_y": 454,
+      "confidence": 0.997408,
+      "content": "险度百分比。",
+      "top_left_x": 107,
+      "top_left_y": 438
+    },
+    {
+      "bottom_right_x": 196,
+      "bottom_right_y": 485,
+      "confidence": 0.998833,
+      "content": "20.B",
+      "top_left_x": 146,
+      "top_left_y": 468
+    },
+    {
+      "bottom_right_x": 938,
+      "bottom_right_y": 516,
+      "confidence": 0.993779,
+      "content": "题析]流行病学研究方法分为三种，观察法、实验法和数理法（理论流行病学）。其中观",
+      "top_left_x": 147,
+      "top_left_y": 500
+    },
+    {
+      "bottom_right_x": 940,
+      "bottom_right_y": 550,
+      "confidence": 0.99926,
+      "content": "察法又分描述性流行病学和分析性流行病学。在分析性流行病学中包括队列研究和病例对照",
+      "top_left_x": 107,
+      "top_left_y": 531
+    },
+    {
+      "bottom_right_x": 155,
+      "bottom_right_y": 581,
+      "confidence": 0.998728,
+      "content": "研究。",
+      "top_left_x": 107,
+      "top_left_y": 563
+    },
+    {
+      "bottom_right_x": 197,
+      "bottom_right_y": 611,
+      "confidence": 0.993614,
+      "content": "21.E",
+      "top_left_x": 145,
+      "top_left_y": 594
+    },
+    {
+      "bottom_right_x": 938,
+      "bottom_right_y": 643,
+      "confidence": 0.964671,
+      "content": "厂题析]，在队列研究中，若研究对象为固定队列时可计算累积发病率。分子为整个观察期内",
+      "top_left_x": 146,
+      "top_left_y": 625
+    },
+    {
+      "bottom_right_x": 938,
+      "bottom_right_y": 674,
+      "confidence": 0.996773,
+      "content": "的发病例数，故A不正确；累积发病率的分母为观察开始的人口数，故B、D不正确；C本身为",
+      "top_left_x": 108,
+      "top_left_y": 657
+    },
+    {
+      "bottom_right_x": 472,
+      "bottom_right_y": 705,
+      "confidence": 0.997519,
+      "content": "错误说法，两组发病率之差为特异危险度。",
+      "top_left_x": 109,
+      "top_left_y": 689
+    },
+    {
+      "bottom_right_x": 197,
+      "bottom_right_y": 737,
+      "confidence": 0.998026,
+      "content": "22.E",
+      "top_left_x": 146,
+      "top_left_y": 719
+    },
+    {
+      "bottom_right_x": 938,
+      "bottom_right_y": 769,
+      "confidence": 0.980811,
+      "content": "题析】估计因素与疾病的关联强度需要考虑暴露组和非暴露组的率的情况，单纯某种率",
+      "top_left_x": 148,
+      "top_left_y": 753
+    },
+    {
+      "bottom_right_x": 938,
+      "bottom_right_y": 800,
+      "confidence": 0.9866,
+      "content": "并不能说明因素与疾病的关联强度大小，故A、B不正确。C为该因素的暴露率，暴露率大，不",
+      "top_left_x": 110,
+      "top_left_y": 785
+    },
+    {
+      "bottom_right_x": 938,
+      "bottom_right_y": 831,
+      "confidence": 0.995164,
+      "content": "能说明因素与疾病的关联强度大，故C也不正确。D为病例对照研究中的估计因素与疾病关联强",
+      "top_left_x": 110,
+      "top_left_y": 816
+    },
+    {
+      "bottom_right_x": 291,
+      "bottom_right_y": 861,
+      "confidence": 0.998263,
+      "content": "度的指标，也不正确",
+      "top_left_x": 109,
+      "top_left_y": 846
+    },
+    {
+      "bottom_right_x": 199,
+      "bottom_right_y": 893,
+      "confidence": 0.999066,
+      "content": "23.A",
+      "top_left_x": 147,
+      "top_left_y": 876
+    },
+    {
+      "bottom_right_x": 939,
+      "bottom_right_y": 929,
+      "confidence": 0.994469,
+      "content": "[题析]队列研究属于观察法，是根据研究对象（未患病）因素的自然暴露情况进行分组",
+      "top_left_x": 147,
+      "top_left_y": 906
+    },
+    {
+      "bottom_right_x": 941,
+      "bottom_right_y": 958,
+      "confidence": 0.979512,
+      "content": "的，故C、E不正确。B为在实验性研究中为保证两组或多组在施加措施前采用的分组方法，L",
+      "top_left_x": 109,
+      "top_left_y": 940
+    },
+    {
+      "bottom_right_x": 215,
+      "bottom_right_y": 989,
+      "confidence": 0.99924,
+      "content": "为错误说法。",
+      "top_left_x": 110,
+      "top_left_y": 972
+    },
+    {
+      "bottom_right_x": 199,
+      "bottom_right_y": 1021,
+      "confidence": 0.999883,
+      "content": "24.A",
+      "top_left_x": 146,
+      "top_left_y": 1001
+    },
+    {
+      "bottom_right_x": 939,
+      "bottom_right_y": 1051,
+      "confidence": 0.983433,
+      "content": "题析！队列研究不同于描述性研究和病例对照研究，可直接获得两组的发病率，从而能首",
+      "top_left_x": 149,
+      "top_left_y": 1036
+    },
+    {
+      "bottom_right_x": 938,
+      "bottom_right_y": 1083,
+      "confidence": 0.996932,
+      "content": "接估计因素与发病的关联强度。队列研究是从因到果的研究，故B不正确；队列研究是从暴露",
+      "top_left_x": 111,
+      "top_left_y": 1066
+    },
+    {
+      "bottom_right_x": 941,
+      "bottom_right_y": 1115,
+      "confidence": 0.986108,
+      "content": "到结果的研究，需要随访观察结局的出现，需要的样本量相对于病例对照研究要大的多，故C",
+      "top_left_x": 110,
+      "top_left_y": 1098
+    },
+    {
+      "bottom_right_x": 937,
+      "bottom_right_y": 1146,
+      "confidence": 0.989709,
+      "content": "不正确；实验性研究，采取随机分组，保证两组的均衡可比，比较组间唯一的差别为有无试验医",
+      "top_left_x": 110,
+      "top_left_y": 1129
+    },
+    {
+      "bottom_right_x": 791,
+      "bottom_right_y": 1179,
+      "confidence": 0.997026,
+      "content": "素，从理论上讲，其因果说服力最强，故D不正确。E为病例对照研究的特点。",
+      "top_left_x": 109,
+      "top_left_y": 1161
+    },
+    {
+      "bottom_right_x": 198,
+      "bottom_right_y": 1209,
+      "confidence": 0.988233,
+      "content": "25.E",
+      "top_left_x": 148,
+      "top_left_y": 1192
+    },
+    {
+      "bottom_right_x": 940,
+      "bottom_right_y": 1242,
+      "confidence": 0.996703,
+      "content": "题析]队列研究因素与疾病的关系时间清楚，因在前，果在后，故E不正确，但对于本",
+      "top_left_x": 149,
+      "top_left_y": 1224
+    },
+    {
+      "bottom_right_x": 939,
+      "bottom_right_y": 1273,
+      "confidence": 0.996985,
+      "content": "题而言，则为正确选项。相对于病例对照研究，队列研究观察时间相对较长，也易发生失访偏",
+      "top_left_x": 109,
+      "top_left_y": 1256
+    },
+    {
+      "bottom_right_x": 939,
+      "bottom_right_y": 1304,
+      "confidence": 0.995016,
+      "content": "倚，其设计的要求高，实施起来复杂，耗费的时间、物力和人力较多，故A、B、C属于队列研",
+      "top_left_x": 110,
+      "top_left_y": 1287
+    },
+    {
+      "bottom_right_x": 569,
+      "bottom_right_y": 1334,
+      "confidence": 0.997209,
+      "content": "究的缺点，对于本题则为不正确选项，D为错误说法",
+      "top_left_x": 111,
+      "top_left_y": 1319
+    },
+    {
+      "bottom_right_x": 199,
+      "bottom_right_y": 1367,
+      "confidence": 0.998643,
+      "content": "26.D",
+      "top_left_x": 148,
+      "top_left_y": 1350
+    },
+    {
+      "bottom_right_x": 938,
+      "bottom_right_y": 1418,
+      "confidence": 0.999658,
+      "content": "53",
+      "top_left_x": 916,
+      "top_left_y": 1397
+    }
+  ],
+  "request_id": "2026122818300002D9649574DE05149A77",
+  "success": true,
+  "task_id": "amk-tool-image-ocr-3027603968258",
+  "task_type": "image-ocr",
+  "usage": {
+    "normalized_usage": 0.00138
+  }
+}

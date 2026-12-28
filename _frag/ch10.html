@@ -1,0 +1,48 @@
+  <h3>课件口径补全：5S 体系、I² 与六条通病</h3>
+
+  <div class="review-table is-compact" data-review-evidence="s12">
+    <table>
+      <caption>证据提供模式的 5S 体系（自上而下）：每一层举一个证据库</caption>
+      <thead><tr><th scope="col">层级</th><th scope="col">英文</th><th scope="col">举例</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">证据系统</th><td>Systems</td><td>Map of Medicine</td></tr>
+        <tr><th scope="row">综合证据</th><td>Summaries</td><td>Clinical Evidence</td></tr>
+        <tr><th scope="row">证据概要</th><td>Synopses</td><td>EBM Reviews</td></tr>
+        <tr><th scope="row">系统综述</th><td>Systematic reviews</td><td>Cochrane Library</td></tr>
+        <tr><th scope="row">原始研究</th><td>Studies</td><td>Medline</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="review-callout is-method" data-label="流程" data-review-evidence="s12">
+    <p>Meta 分析流程（比一般科研多五步）：提出问题 → 文献检索 → <strong>文献选择</strong> → <strong>数据提取</strong> → <strong>质量评价</strong> → 齐性检验（异质性）→ 加权合并 → <strong>敏感性分析</strong> → <strong>发表偏倚检验</strong> → 书写报告。可合并的原始研究：横断面、病例对照、队列、临床试验、诊断研究；研究问题四类：病因、疗效、诊断、预后。<a href="#s12">S12 · 第 13–21 页</a></p>
+  </div>
+
+  <div class="review-callout is-exam">
+    <p class="review-callout-label">异质性处理策略（必考分级）</p>
+    <p>Q 检验 <mark>P&lt;0.10 即判为显著异质</mark>；I² 表示异质性部分在效应量总变异中所占比重。<strong>I²&lt;25%</strong> 无显著异质性 → 固定效应模型；<strong>25%≤I²≤75%</strong> 中度 → 随机效应模型；<strong>I²&gt;75%</strong> 高度 → 不做简单合并，改用亚组分析、Meta 回归，必要时只做描述。异质性常见原因：研究设计不同（交叉/平行）、实施不同（长期/短期）、人群不同（西方/东方）、暴露与结局定义不同、调整协变量不同。<a href="#s12">S12 · 第 36–37 页</a></p>
+  </div>
+
+  <div class="review-table is-compact" data-review-evidence="s12">
+    <table>
+      <caption>质量评价工具与报告规范：按研究类型配工具</caption>
+      <thead><tr><th scope="col">对象</th><th scope="col">工具/规范</th><th scope="col">要点</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">观察性研究（病例对照/队列）</th><td>Newcastle-Ottawa Scale（NOS）</td><td>三星模块：选择（人群选择最多 1☆/条）、可比性（最多 2☆）、暴露或结果（每条约 1☆）</td></tr>
+        <tr><th scope="row">随机对照试验</th><td>Jadad 量表（<em>课件注明不推荐</em>）→ Cochrane 偏倚风险工具</td><td>Jadad：随机 2 分＋双盲 2 分＋失访 1 分；Cochrane 工具六域：随机序列产生、分配隐藏、盲法、结果数据不完整、选择性报告、其他偏倚</td></tr>
+        <tr><th scope="row">观察性研究 Meta 报告</th><td><strong>MOOSE</strong></td><td>Meta-analysis of Observational Studies in Epidemiology</td></tr>
+        <tr><th scope="row">RCT 的 Meta/系统综述报告</th><td><strong>PRISMA</strong></td><td>Preferred Reporting Items for Systematic Reviews and Meta-Analyses（前身 QUOROM）</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="review-callout is-method" data-label="实例" data-review-evidence="s12">
+    <p><strong>巧克力与心血管病</strong>（队列研究）：检索 4 563 篇 → 看题目摘要排除 4 510（综述、动物、体外、横断面、病例对照）→ 全文 53 篇 → 暴露不相关 20、结局不相关 27 → 最终纳入 <strong>6 篇</strong>。合并 RR＝<mark>0.88（0.79–0.97）</mark>，但 P&lt;0.001、I²＝81.2%（高度异质），因此同时给出随机效应模型结果；漏斗图 + Egger 检验 <strong>P＝0.02</strong>，提示存在发表偏倚。<a href="#s12">S12 · 第 44–49 页</a></p>
+  </div>
+
+  <div class="review-callout is-trap" data-label="易错" data-review-evidence="s12">
+    <p>① 漏斗图判读：<strong>无偏倚时是对称的倒置漏斗</strong>；权重大的研究集中在图上部窄范围，权重小的散在图底宽范围；明显不对称提示偏倚。检验用 Egger 回归、Begg 秩相关；校正可用 trim-and-fill（STATA 的 metatrim）。<br>
+    ② Meta 分析的三大缺陷：<mark>Garbage in, garbage out</mark>（原始研究质量差，合并只会更精确地错）、异质性（apples and oranges）、发表偏倚（夸大疗效或关联强度）。<br>
+    ③ 六条通病（写综述/评价时逐条自查）：文献查全率不高、未列出被排除的研究、忽视资料的可合并性、缺少对原始研究的质量评价、缺少对异质性的解释、缺少对发表偏倚的检验与校正。<a href="#s12">S12 · 第 17–18、49、69 页</a></p>
+  </div>
+
